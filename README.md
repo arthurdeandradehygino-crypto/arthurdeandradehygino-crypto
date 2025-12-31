@@ -1,16 +1,44 @@
-## Hi there 👋
+### Hi there 😎
 
-<!--
-**arthurdeandradehygino-crypto/arthurdeandradehygino-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Arthur de Andrade, I am a dev passionate about technology!
 
-Here are some ideas to get you started:
+This is the space where I spend most of my time where, imagination and creativity become code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about anything [here](https://www.linkedin.com/)
+- 📫 How to reach me: [@_](https://www.instagram.com/);
+
+
+<br />
+
+### Connect with me:
+
+<p>
+<a href="https://www.instagram.com/">
+<img align="left" alt="icone do instagram uma camera dentro de um quadrado" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
+</a>
+<a href="https://www.linkedin.com/">
+<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
+</a>
+</p>
+<br />
+<br />
+
+
+<p align="left">
+ <br />
+ Languages and Tools:
+ </p>
+<br />
+
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
+
+
+<br />
+
+[![Arthur's github stats](https://github-readme-stats.vercel.app/api?username=rodolfomori&show_icons=true&theme=buefy)](https://github.com/rodolfomori/github-readme-stats)
+
+<br />
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rodolfomori&layout=compact&show_icons=true&theme=buefy)](https://github.com/rodolfomori/github-readme-stats)
