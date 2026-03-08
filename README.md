@@ -4,7 +4,7 @@ Hi, I'm Arthur de Andrade, I am a dev passionate about technology!
 
 This is the space where I spend most of my time where, imagination and creativity become code.
 
-- 💬 Ask me about anything [here](https://www.linkedin.com/)
+- 💬 Ask me about anything [here](www.linkedin.com/in/arthur-de-andrade-hygino-a87415325)
 - 📫 How to reach me: [@_](https://www.instagram.com/);
 
 
